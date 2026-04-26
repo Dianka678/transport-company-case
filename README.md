@@ -34,33 +34,12 @@
 
 **Цель:** Оптимизация процессов обработки заявок и контроль финансовых показателей.
 
----
-
-## 📁 Структура репозитория
-transport-company-case/
-│
-├── 📄 README.md # Основная документация
-├── LICENSE # Лицензия MIT
-│
-├── 📂 diagrams/ # Диаграммы
-│ ├── 📄 bpmn_screenshot.png
-│ └── 📄 er_screenshot.png
-│
-├── sql/ # SQL-скрипты
-│ ├── 📄 01_create_schema.sql # Создание таблиц
-│ ├── 📄 02_insert_data.sql # Тестовые данные
-│ └── 📄 03_report_query.sql # Отчетный запрос
-│
-└── 📂 docs/ # Документация
-└── 📄 business_process.md # Описание процесса
-
----
 
 ## 🔄 Бизнес-процесс
 
 ### 📊 BPMN-диаграмма
 
-![BPMN Диаграмма](diagrams/screenshots/bpmn_screenshot.png)
+![BPMN Диаграмма](diagrams/bpmn_screenshot.png)
 
 **Основные этапы:**
 
@@ -81,7 +60,6 @@ transport-company-case/
 - ❌ Отказ при неоплате счета
 - ❌ Отказ при отсутствии машины
 
-📥 **Открыть интерактивную версию:** [bpmn_process.html](diagrams/bpmn_process.html)
 
 ---
 
@@ -89,7 +67,7 @@ transport-company-case/
 
 ### 📊 ER-диаграмма
 
-![ER Диаграмма](diagrams/screenshots/er_screenshot.png)
+![ER Диаграмма](diagrams/er_screenshot.png)
 
 **Сущности и связи:**
 
@@ -111,7 +89,6 @@ transport-company-case/
 6. **LOGISTICIAN** - логисты
 7. **TRIP** - рейсы
 
-📥 **Открыть интерактивную версию:** [er_diagram.html](diagrams/er_diagram.html)
 
 Подробнее: [docs/business_process.md](docs/business_process.md)
 
@@ -185,7 +162,7 @@ SELECT * FROM invoices;
 ✅ Спроектирована нормализованная БД (3NF)
 ✅ Реализован аналитический отчет с CTE
 ✅ Подготовлена полная документация
-✅ Созданы интерактивные HTML-диаграммы
+✅ Созданы диаграммы
 Метрики проекта
 7 таблиц в базе данных
 5 связей между сущностями
